@@ -20,51 +20,94 @@ Author Baljeet Singh
 
 Table of Contents
 1.    Introduction    5
+
 1.1    Purpose    5
+
 1.2    Scope    5
+
 1.3    Definitions, Acronyms and Abbreviations    6
+
 1.4    References    6
+
 1.5    Overview    6
+
 2.    Overall Description    6
+
 3.    Specific Requirements    8
+
 3.1    Functionality    8
+
 3.1.1    Logon Capabilities    8
+
 3.1.2    Mobile Devices    8
+
 3.1.3    Alerts    8
+
 3.2    Usability    8
+
 3.3    Reliability    8
+
 3.3.1    Availability    9
+
 3.3.2    Mean Time Between Failures (MTBF)    9
+
 3.3.3    Mean Time to Repair (MTTR)    9
+
 3.3.4    Accuracy    9
+
 3.3.5    Maximum Bugs or Defect Rate    9
+
 3.3.6    Access Reliability    9
+
 3.4    Performance    9
+
 3.4.1    Response Time    9
+
 3.4.2    Administrator/Librarian Response    9
 3.4.3    Throughput    9
+
 3.4.4    Capacity    9
+
 3.4.5    Resource Utilization    9
+
 3.5    Supportability    9
+
 3.5.1    Internet Protocols    9
+
 3.5.2    Information Security Requirement    9
 3.5.3    Billing System Data Compatibility    10
 3.5.4    Maintenance    10
+
 3.5.5    Standards    10
+
 3.6    Design Constraints    10
-3.6.1    Software Language Used    10
+
+3.6.1    Software Language Used   10
+
 3.6.2    Development Tools    10
+
 3.6.3    Class Libraries    10
+
 3.7    On-line User Documentation and Help System Requirements    10
+
 3.8    Purchased Components    10
+
 3.9    Interfaces    11
+
 3.9.1    User Interfaces    11
+
 3.9.2    Hardware Interfaces    13
+
 3.9.3    Software Interfaces    13
+
 3.9.4    Communications Interfaces    13
+
 3.10    Licensing Requirements    13
+
 3.11    Legal, Copyright, and Other Notices    13
+
 3.12    Applicable Standards    13
+
 4.    Supporting Information    13
 
 
